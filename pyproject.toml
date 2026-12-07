@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qpo"
+version = "0.1.0"
+description = "Quantum computing for finance: from Bell states to QAOA portfolio optimization."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "qiskit>=2.0",
+    "qiskit-aer>=0.17",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "matplotlib>=3.8", "pylatexenc>=2.10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
